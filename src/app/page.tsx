@@ -41,7 +41,7 @@ const workflowIcons: Record<string, React.ComponentType<{ className?: string }>>
 
 const signals: [string, string][] = [
   ["24/7", "Always-on coverage"],
-  ["< 60 s", "Missed-call text-back"],
+  ["Automated", "Missed-call follow-up"],
   ["0", "Payments approved without a human"],
   ["1", "Workflow at a time, measured"],
 ];
