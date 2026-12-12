@@ -29,7 +29,7 @@ export const pricingTiers: PricingTier[] = [
     ctaHref: "/book-a-call",
     features: [
       "Call capture live within 24 hours",
-      "Missed callers get a text back within a minute",
+      "Automated SMS follow-up after eligible missed calls, subject to carrier approval and successful activation.",
       "Text-back starts once carrier approval clears (10DLC, usually 2–7 business days)",
       "Your 7 days start when texts go live, not before",
       "Email alert with the caller's number and time for every missed call",
