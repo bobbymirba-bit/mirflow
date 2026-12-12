@@ -54,7 +54,7 @@ export default function LocalServicesPage() {
               to voicemail.
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-white/75">
-              Mirflow answers your phone after hours, texts back every missed call during the day,
+              Mirflow answers your phone after hours, automates text follow-up for eligible missed calls once messaging is activated,
               and follows up on quotes automatically — so the business runs and you move forward.
             </p>
             <Button asChild size="lg" variant="gradient" className="mt-9">
